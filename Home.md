@@ -47,9 +47,21 @@ msfconsole -x "use exploit/windows/smb/ms10_061_spoolss; set PNAME XPSPrinter; s
 * ReGex q
 * CISCO ESA - DLP
 * Microsoft 365 -> DLP is included -> could use Regulations to apply DLP rules
+* Host Based DLP
+* Network Based DLP
+* [What is a Hashed Email and Why Should Marketers Care? (privy.com)](https://www.privy.com/blog/what-is-a-hashed-email-and-why-should-marketers-care#:~:text=A%20hashing%20algorithm%20transforms%20email%20addresses%20into%20hexadecimal,behaviors%20attached%20to%20the%20email%20address%20are%20recorded.)
+* [Mobile Advertising IDs, explained | BRIDGE (thebridgecorp.com)](https://www.thebridgecorp.com/mobile-ad-ids-explained/#:~:text=Mobile%20Advertising%20IDs%20%E2%80%94%20or%20MAIDs%2C%20for%20short,use%20them%20to%20serve%20you%20ads%20for%20blenders.)
+* [DNS tunneling (cisco.com)](https://learn-umbrella.cisco.com/solution-briefs/dns-tunneling)
+* https://www.spirion.com/products/sensitive-data-manager/
+* https://mydlp.com/
+* http://truecrypt.sourceforge.net/
+* [Ashley Madison data breach - Wikipedia](https://en.wikipedia.org/wiki/Ashley_Madison_data_breach)
+* [sonyhack.pdf (bu.edu)](https://www.cs.bu.edu/~goldbe/teaching/HW55815/presos/sonyhack.pdf)
+* [Lessons learned: The Capital One breach](https://resources.infosecinstitute.com/topic/lessons-learned-the-capital-one-breach/#:~:text=The%20Capital%20One%20breach%20was%20accomplished%20by%20a,was%20vulnerable%20to%20a%20server-side%20request%20forgery%20attack.)
+* [The Target Breach (bucks.edu)](https://www.bucks.edu/media/bcccmedialibrary/con-ed/itacademy/The-Target-Breach.pdf)
 
-Host Based DLP
-Network Based DLP
+* [Sample Addresses! (summet.com)](https://www.summet.com/dmsi/html/codesamples/addresses.html)
+* [Learn Regex: A Beginner's Guide - SitePoint](https://www.sitepoint.com/learn-regex/)
 # Kahoots
 - 1. Endpoint https://kahoot.it/challenge/?quiz-id=7e1ae79b-0fe7-4b3f-9006-c7f97e04b828&single-player=true
 - 2. Honeypot - https://kahoot.it/challenge/?quiz-id=1068ab51-9a3a-41de-b7c9-2c0add15d0d9&single-player=true
