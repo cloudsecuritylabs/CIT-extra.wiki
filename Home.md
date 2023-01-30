@@ -59,7 +59,6 @@ msfconsole -x "use exploit/windows/smb/ms10_061_spoolss; set PNAME XPSPrinter; s
 * [sonyhack.pdf (bu.edu)](https://www.cs.bu.edu/~goldbe/teaching/HW55815/presos/sonyhack.pdf)
 * [Lessons learned: The Capital One breach](https://resources.infosecinstitute.com/topic/lessons-learned-the-capital-one-breach/#:~:text=The%20Capital%20One%20breach%20was%20accomplished%20by%20a,was%20vulnerable%20to%20a%20server-side%20request%20forgery%20attack.)
 * [The Target Breach (bucks.edu)](https://www.bucks.edu/media/bcccmedialibrary/con-ed/itacademy/The-Target-Breach.pdf)
-
 * [Sample Addresses! (summet.com)](https://www.summet.com/dmsi/html/codesamples/addresses.html)
 * [Learn Regex: A Beginner's Guide - SitePoint](https://www.sitepoint.com/learn-regex/)
 # Kahoots
