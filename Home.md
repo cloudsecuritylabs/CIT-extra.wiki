@@ -134,6 +134,11 @@ msfconsole -x "use exploit/windows/smb/ms10_061_spoolss; set PNAME XPSPrinter; s
 * source = "/var/log/auth.log" authentication failure | stats count as FailedLoginsCount by user | search FailedLoginsCount > 2
 *  ( just try su testlog, provide wrong passwd for 4-5 times)
 
+##
+'''
+sudo curl -ku 'student:[P@ssw.rd1234]' https://localhost:8089/servicesNS/nobody/TA-Demisto/configs/conf-demistosetup/demistoenv/ -d VALIDATE_SSL=false
+'''
+
 # Extra links
 - https://docs.splunk.com/Documentation/Splunk/9.0.3/Search/Usingthesearchassistant
 - NoSQL: https://www.mongodb.com/nosql-explained
