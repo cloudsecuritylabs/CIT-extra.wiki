@@ -108,6 +108,32 @@ msfconsole -x "use exploit/windows/smb/ms10_061_spoolss; set PNAME XPSPrinter; s
 * [HowTo: Retrieve Email from a POP3 Server using the Command Line - ShellHacks](https://www.shellhacks.com/retrieve-email-pop3-server-command-line/#:~:text=POP3%20Commands%20with%20Description%20%20%20%20Command,%2BOK%202%20320%20%206%20more%20rows%20)
 * https://o365info.com/how-to-simulate-e-mail-spoof-attack-part-11-of-12/
 
+# Advances SIEM:
+
+* sourcetype="snort" AND 8.8.8.8
+
+## Lab1 - Log Queries:
+* source="/var/log/auth.log"
+* source="/var/log/*"
+* source="/var/log/auth.log" authentication failure
+* source="/var/log/auth.log" authentication failure user=student
+
+## Lab 2: Log parsing - extracting fields
+* source="/var/log/apache2/access.log"
+* status_code = 404
+
+## Lab3: Search Operators
+* host IN  ("studentub" , "DESKTOP-0UMTA4K")
+* source = "/var/log/apache2/access.log" AND (status_code=200 OR status_code=404)
+* source = "/var/log/apache2/access.log" AND status_code=200
+* source = "/var/log/apache2/access.log" NOT request_url = "/random"
+
+## Lab4: Advanced Queries
+* source = "/var/log/auth.log" authentication failure | stats count as FailedLoginsCount by user
+* Try visualization - column chart, pie chart
+* source = "/var/log/auth.log" authentication failure | stats count as FailedLoginsCount by user | search FailedLoginsCount > 2
+*  ( just try su testlog, provide wrong passwd for 4-5 times)
+
 # Extra links
 - https://docs.splunk.com/Documentation/Splunk/9.0.3/Search/Usingthesearchassistant
 - NoSQL: https://www.mongodb.com/nosql-explained
