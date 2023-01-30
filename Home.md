@@ -45,7 +45,6 @@
 sudo lsof -i -P -n | grep LISTENooo]u7                        
 msfconsole -x "use exploit/windows/smb/ms10_061_spoolss; set PNAME XPSPrinter; set RHOST ; set LHOST ; set LPORT 4444; exploit; exit"
 
-
 # Data Loss Prevention
 * LAB 1: [World’s Biggest Data Breaches & Hacks — Information is Beautiful](https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)
 * Steganography: [Steganography Demo (vu.nl)](https://www.cs.vu.nl/~ast/books/mos2/zebras.html)
@@ -79,7 +78,6 @@ msfconsole -x "use exploit/windows/smb/ms10_061_spoolss; set PNAME XPSPrinter; s
 * Receiving messages: IMAP, POP3
 * MAIL from
 * RCPT to
-
 * Try out in class:
 * https://mxtoolbox.com/MXLookup.aspx - Try out with Yahoo!
 * https://dmarcian.com/domain-checker/?domain=yahoo.com
@@ -109,7 +107,6 @@ msfconsole -x "use exploit/windows/smb/ms10_061_spoolss; set PNAME XPSPrinter; s
 * POP = Post Office Protocol
 * [HowTo: Retrieve Email from a POP3 Server using the Command Line - ShellHacks](https://www.shellhacks.com/retrieve-email-pop3-server-command-line/#:~:text=POP3%20Commands%20with%20Description%20%20%20%20Command,%2BOK%202%20320%20%206%20more%20rows%20)
 * https://o365info.com/how-to-simulate-e-mail-spoof-attack-part-11-of-12/
-
 
 # Extra links
 - https://docs.splunk.com/Documentation/Splunk/9.0.3/Search/Usingthesearchassistant
