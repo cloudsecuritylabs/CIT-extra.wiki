@@ -141,6 +141,7 @@ sudo curl -ku 'student:[P@ssw.rd1234]' https://localhost:8089/servicesNS/nobody/
 
 # Installing Demisto
 - just enable a bridge adapter to VM to have a direct connection to the internet. NOT VIA PFSENSE. Lab getting stuck at demisto/stix docker pull.
+- https://localhost:8443/#/login - Demisto UI!!
 # Extra links
 - https://docs.splunk.com/Documentation/Splunk/9.0.3/Search/Usingthesearchassistant
 - NoSQL: https://www.mongodb.com/nosql-explained
