@@ -3,7 +3,16 @@
 * https://www.youtube.com/c/CloudSecurityTrainingConsulting
 * https://github.com/cloudsecuritylabs
 
-Windows 10 ova
+# Kahoots
+- 1. Endpoint https://kahoot.it/challenge/?quiz-id=7e1ae79b-0fe7-4b3f-9006-c7f97e04b828&single-player=true
+- 2. Honeypot - https://kahoot.it/challenge/?quiz-id=1068ab51-9a3a-41de-b7c9-2c0add15d0d9&single-player=true
+- 3. DLP - https://kahoot.it/challenge/?quiz-id=16c30df7-b398-4516-ad2c-428cc746c0da&single-player=true
+- 4. Mail Security - https://kahoot.it/challenge/?quiz-id=04fb7109-9817-414f-ada2-ed517d2068a6&single-player=true
+- 5. SEIM Intro - https://kahoot.it/challenge/?quiz-id=b9224110-8cfd-4920-befb-6e021185e98c&single-player=true
+- 6. Advanced SEIM - https://kahoot.it/challenge/?quiz-id=9835867a-642c-4379-899b-7290705482ed&single-player=true
+- 7. SOAR - https://kahoot.it/challenge/?quiz-id=89a18c42-54cc-45b8-8b22-e3a8bd00c6ac&single-player=true
+
+# Windows 10 ova
 * [Download a Windows 10 virtual machine - Windows app development (microsoft.com)](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
 # EndPoint Security
 * [What is an Endpoint Device? | Barracuda Networks](https://www.barracuda.com/glossary/endpoint-device#:~:text=An%20endpoint%20device%20is%20a%20LAN-%20or%20WAN-connected,as%20a%20user%20endpoint%20in%20a%20distributed%20network.)
@@ -61,14 +70,46 @@ msfconsole -x "use exploit/windows/smb/ms10_061_spoolss; set PNAME XPSPrinter; s
 * [The Target Breach (bucks.edu)](https://www.bucks.edu/media/bcccmedialibrary/con-ed/itacademy/The-Target-Breach.pdf)
 * [Sample Addresses! (summet.com)](https://www.summet.com/dmsi/html/codesamples/addresses.html)
 * [Learn Regex: A Beginner's Guide - SitePoint](https://www.sitepoint.com/learn-regex/)
-# Kahoots
-- 1. Endpoint https://kahoot.it/challenge/?quiz-id=7e1ae79b-0fe7-4b3f-9006-c7f97e04b828&single-player=true
-- 2. Honeypot - https://kahoot.it/challenge/?quiz-id=1068ab51-9a3a-41de-b7c9-2c0add15d0d9&single-player=true
-- 3. DLP - https://kahoot.it/challenge/?quiz-id=16c30df7-b398-4516-ad2c-428cc746c0da&single-player=true
-- 4. Mail Security - https://kahoot.it/challenge/?quiz-id=04fb7109-9817-414f-ada2-ed517d2068a6&single-player=true
-- 5. SEIM Intro - https://kahoot.it/challenge/?quiz-id=b9224110-8cfd-4920-befb-6e021185e98c&single-player=true
-- 6. Advanced SEIM - https://kahoot.it/challenge/?quiz-id=9835867a-642c-4379-899b-7290705482ed&single-player=true
-- 7. SOAR - https://kahoot.it/challenge/?quiz-id=89a18c42-54cc-45b8-8b22-e3a8bd00c6ac&single-player=true
+
+# Chapter 4: Mail Security
+* https://howto.lintel.in/domain-registry-vs-registrar-vs-registrant/
+* https://www.nccoe.nist.gov/sites/default/files/library/sp1800/dns-secure-email-nist-sp1800-6b.pdf
+* Netstat -tulnp
+* Sending messages: SMTP
+* Receiving messages: IMAP, POP3
+* MAIL from
+* RCPT to
+
+* Try out in class:
+* https://mxtoolbox.com/MXLookup.aspx - Try out with Yahoo!
+* https://dmarcian.com/domain-checker/?domain=yahoo.com
+* Mail Security Products on Azure marketplace
+* POP3 - 110, POP3 encrypted - 995
+* IMAP - 143, IMAP encrypted - 993
+* Domain-Based Message Authentication Reporting and Conformance 
+* [POP, IMAP, and SMTP settings - Office Support (microsoft.com)](https://support.microsoft.com/en-us/office/pop-imap-and-smtp-settings-8361e398-8af4-4e97-b147-6c6c4ac95353)
+* ARP vs DNS (IP-MAC, IP-Domain name) (https://www.geeksforgeeks.org/difference-between-arp-and-rarp/ )
+* Zone transfer  - I have details of network components, DHCP Server, Mail Server etc
+* DNS Poisoning
+* What happens if an attacker modifies the c:\Windows\ProgramFiles\DNS\hosts file?
+* Can you only assign domain name and no IP address?
+* Email reputation system - don’t be blacklisted! VT.EDU!
+* DNS responses are usually not authenticated!!! Unless you have DNSSEC
+* How do you protect the HOST file? Read only, IDS, FIM
+* You want multiple names to one server → CNAME
+* Hostname to Ipv6 address
+* Reverse look up → IP to DNS -->PTR
+* Where do you store DKIM/SPF data? DNS txt field
+* SPF is getting outdated
+* For web server information, what record to use? SRV
+* SPLIT DNS
+* What is a return path address?
+* [A Complete List of SMTP Commands and What They are Used For - Tech Spirited](https://techspirited.com/a-complete-list-of-smtp-commands#:~:text=List%20of%20SMTP%20Commands%20%20%20S.%20No.,%20%20DSN%20%2016%20more%20rows%20)
+* [SMTP Commands: all you need to know (serversmtp.com)](https://serversmtp.com/smtp-commands/)
+* POP = Post Office Protocol
+* [HowTo: Retrieve Email from a POP3 Server using the Command Line - ShellHacks](https://www.shellhacks.com/retrieve-email-pop3-server-command-line/#:~:text=POP3%20Commands%20with%20Description%20%20%20%20Command,%2BOK%202%20320%20%206%20more%20rows%20)
+* https://o365info.com/how-to-simulate-e-mail-spoof-attack-part-11-of-12/
+
 
 # Extra links
 - https://docs.splunk.com/Documentation/Splunk/9.0.3/Search/Usingthesearchassistant
