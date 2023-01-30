@@ -1,4 +1,12 @@
+# About Ankan
+* https://www.linkedin.com/in/ankanbasu/
+* https://www.youtube.com/c/CloudSecurityTrainingConsulting
+* https://github.com/cloudsecuritylabs
+
 # Kahoots
+- 1. Endpoint https://kahoot.it/challenge/?quiz-id=7e1ae79b-0fe7-4b3f-9006-c7f97e04b828&single-player=true
+- 2. Honeypot - https://kahoot.it/challenge/?quiz-id=1068ab51-9a3a-41de-b7c9-2c0add15d0d9&single-player=true
+- 3. DLP - https://kahoot.it/challenge/?quiz-id=16c30df7-b398-4516-ad2c-428cc746c0da&single-player=true
 
 # Extra links
 - https://docs.splunk.com/Documentation/Splunk/9.0.3/Search/Usingthesearchassistant
