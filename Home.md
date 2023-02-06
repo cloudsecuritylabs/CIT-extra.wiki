@@ -4,6 +4,7 @@
 * https://github.com/cloudsecuritylabs
 
 # Kahoots
+- Final Exam Review: https://kahoot.it/challenge/?quiz-id=981cba5e-8473-431f-8d37-bed51f30b6e7&single-player=true
 - 1. Endpoint https://kahoot.it/challenge/?quiz-id=7e1ae79b-0fe7-4b3f-9006-c7f97e04b828&single-player=true
 - 2. Honeypot - https://kahoot.it/challenge/?quiz-id=1068ab51-9a3a-41de-b7c9-2c0add15d0d9&single-player=true
 - 3. DLP - https://kahoot.it/challenge/?quiz-id=16c30df7-b398-4516-ad2c-428cc746c0da&single-player=true
@@ -11,6 +12,7 @@
 - 5. SEIM Intro - https://kahoot.it/challenge/?quiz-id=b9224110-8cfd-4920-befb-6e021185e98c&single-player=true
 - 6. Advanced SEIM - https://kahoot.it/challenge/?quiz-id=9835867a-642c-4379-899b-7290705482ed&single-player=true
 - 7. SOAR - https://kahoot.it/challenge/?quiz-id=89a18c42-54cc-45b8-8b22-e3a8bd00c6ac&single-player=true
+- 8. Physical Security - https://kahoot.it/challenge/?quiz-id=e5e1946c-ad30-46b5-84e5-d4222fbc722c&single-player=true
 
 # Windows 10 ova
 * [Download a Windows 10 virtual machine - Windows app development (microsoft.com)](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/)
